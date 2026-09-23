@@ -1,130 +1,71 @@
-Welcome to the Crop-Price-Forecaster wiki!
 # 🌾 Crop Price Forecaster
 
-> **An intelligent Android application designed to help farmers, traders, and agricultural stakeholders understand crop-price trends and make better selling decisions using market data, weather signals, and machine learning.**
+### Smart Crop Price Insights for Farmers & Agricultural Stakeholders
+
+Crop Price Forecaster is an Android application designed to provide users with a simple and intuitive way to explore crop prices, market trends, forecasts, and related agricultural information.
+
+The project focuses on making agricultural market information easier to understand and more accessible through a modern mobile application.
 
 ---
 
-## 📌 Project Overview
+## 🎯 What It Offers
 
-Crop prices can change significantly due to market demand, seasonal conditions, weather, supply, and regional factors.
-
-**Crop Price Forecaster** is an Android-based application that brings these signals together into a simple and farmer-friendly interface.
-
-The application is designed to provide:
-
-- 📈 Crop price forecasts
+- 📈 Crop price insights
+- 🌾 Crop-wise information
+- 🏪 Market information
+- 🔔 Price and market alerts
 - 🌦️ Weather-related insights
-- 🏪 Regional market information
-- 🔔 Smart price alerts
-- 👥 Farmer and trader communities
-- 📊 Historical price trends
-- 🤖 Machine-learning-based forecasting
-- 🌱 Crop-specific insights
+- 📊 Easy-to-understand visual information
+- 👥 Community-focused features
+- 📱 Farmer-friendly mobile experience
 
 ---
 
-# 🎯 Objectives
+## 👨‍🌾 Who Is It For?
 
-The main objectives of the project are:
+The application is designed with agricultural users in mind, including:
 
-1. Forecast short-term crop prices.
-2. Help farmers understand possible future price movements.
-3. Combine historical market information with weather-related signals.
-4. Present complex data in a simple visual format.
-5. Provide regional market information.
-6. Notify users about important price changes.
-7. Support better planning for selling and purchasing crops.
+- Farmers
+- Traders
+- Agricultural stakeholders
+- Anyone interested in crop market information
 
 ---
 
-# 👥 Target Users
+## 🚀 Project Vision
 
-### 👨‍🌾 Farmers
+The vision of Crop Price Forecaster is to make agricultural market information:
 
-- Monitor crop prices.
-- View forecasts.
-- Track regional markets.
-- Receive price alerts.
-- Understand possible selling opportunities.
+**Simple • Accessible • Useful • Data-Driven**
 
-### 🏪 Traders
-
-- Monitor market movements.
-- Compare regional prices.
-- Track crop trends.
-- Identify changing market conditions.
-
-### 🏛️ Agricultural Officers
-
-- Monitor regional crop-price trends.
-- Understand market conditions.
-- Support farmers with data-driven information.
+The project aims to help users better understand changing crop prices and market conditions through a convenient mobile experience.
 
 ---
 
-# 🚀 Key Features
+## 📱 Platform
 
-## 📊 1. Crop Price Forecasting
+**Android Application**
 
-The application provides forecast information for selected crops.
-
-Users can view:
-
-- Current price
-- Historical prices
-- Forecast prices
-- Price trends
-- Expected changes
-- Forecast period
-
-The system can be extended to support forecasts ranging from approximately **7 to 30 days**.
+Built with modern Android development technologies and designed with a clean, easy-to-use interface.
 
 ---
 
-## 🌦️ 2. Weather Signals
+## 🔮 Future Scope
 
-Weather conditions can influence crop supply and market prices.
-
-The application architecture allows weather information to be incorporated into the forecasting system.
-
-Potential signals include:
-
-- Temperature
-- Rainfall
-- Humidity
-- Extreme weather conditions
-- Seasonal patterns
+The project can be further expanded with additional crops, markets, regions, languages, data sources, and intelligent features.
 
 ---
 
-## 🏪 3. India Market
+## 👨‍💻 Developer
 
-The application provides a dedicated market section for viewing regional market information.
+**Akshay S**
 
-The system can support markets across states such as:
+Computer Science & Engineering
 
-- Tamil Nadu
-- Kerala
-- Karnataka
-- Maharashtra
-- Andhra Pradesh
-
-Market information can be connected to external agricultural data sources when moving from prototype to production.
+KPR Institute of Engineering and Technology
 
 ---
 
-## 🔔 4. Smart Alerts
+### 🌱 Crop Price Forecaster
 
-Users can receive alerts when important market conditions occur.
-
-Examples:
-
-```text
-🔔 Tomato prices increased by 8%
-
-📍 Coimbatore Market
-
-📈 Current Price: ₹32/kg
-
-⚠️ Significant price movement detected
+> **Understand the market. Track the trends. Plan better.**
